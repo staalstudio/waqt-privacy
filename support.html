@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Waqt — Destek / Support</title>
+<style>
+  :root {
+    --night: #1E1A15;
+    --gold: #D6AA52;
+    --gold-soft: #ECCB85;
+    --cream: #F1E9DA;
+    --muted: #AA9E8A;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--night);
+    color: var(--cream);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header .crescent { font-size: 28px; }
+  h1 { font-size: 22px; color: var(--gold-soft); margin: 0; }
+  .updated { color: var(--muted); font-size: 13px; margin: 4px 0 24px; }
+  .langs { display: flex; gap: 8px; margin-bottom: 28px; }
+  .langs button {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold-soft);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .langs button.active { background: var(--gold); color: var(--night); font-weight: 700; }
+  .intro { color: var(--muted); font-size: 14.5px; margin-bottom: 28px; }
+  section { margin-bottom: 22px; }
+  h2 { font-size: 16.5px; color: var(--gold-soft); font-weight: 700; margin: 0 0 8px; }
+  p { color: var(--muted); font-size: 14.5px; margin: 0; }
+  a { color: var(--gold-soft); }
+  .lang-block { display: none; }
+  .lang-block.active { display: block; }
+  .mail { display:inline-block; margin:6px 0 30px; padding:10px 18px; border:1px solid var(--gold); border-radius:999px; font-size:16px; text-decoration:none; }
+  [dir="rtl"] { text-align: right; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 12.5px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="crescent">🌙</span>
+    <h1 id="pageTitle">Destek</h1>
+  </header>
+
+  <div class="langs">
+    <button data-lang="tr" class="active" onclick="setLang('tr')">Türkçe</button>
+    <button data-lang="en" onclick="setLang('en')">English</button>
+    <button data-lang="ar" onclick="setLang('ar')">العربية</button>
+  </div>
+
+  <!-- TÜRKÇE -->
+  <div class="lang-block active" data-lang="tr">
+    <p class="intro">Waqt hakkında soru, sorun ya da önerin için bize yaz. Genellikle birkaç gün içinde cevap veririz.</p>
+    <a class="mail" href="mailto:waqt@staalstudio.com?subject=Waqt">waqt@staalstudio.com</a>
+    <p class="intro">Bir sorun bildiriyorsan telefonunun modelini, uygulamanın sürümünü (Ayarlar'ın en altında) ve şehrini yazman işimizi kolaylaştırır.</p>
+
+    <section><h2>Bildirimler geç geliyor ya da hiç gelmiyor</h2><p>Telefonun ayarlarında Waqt için pil tasarrufunu kapat ve Android'de "Alarmlar ve hatırlatıcılar" iznini aç. Sessiz mod ya da Odak modu da bildirimleri durdurabilir.</p></section>
+
+    <section><h2>Vakitler camimin takviminden farklı</h2><p>Vakitler cihazında, seçtiğin yönteme göre hesaplanır. Ayarlar'daki «Hesaplama Yöntemi»nden ülkene uygun yöntemi seç; birkaç dakikalık farklar normaldir.</p></section>
+
+    <section><h2>Satın aldığım özellikler görünmüyor</h2><p>Aynı Google Play ya da Apple hesabıyla giriş yaptığından emin ol, sonra Ayarlar'daki «Satın Almaları Geri Yükle»ye dokun.</p></section>
+
+    <section><h2>Verilerim nerede?</h2><p>Waqt hesap istemez; konumun ve ayarların yalnızca cihazında durur. Uygulamayı silince hepsi silinir. Ayrıntılar: <a href="./">Gizlilik Politikası</a> · <a href="terms.html">Kullanım Koşulları</a></p></section>
+  </div>
+
+  <!-- ENGLISH -->
+  <div class="lang-block" data-lang="en">
+    <p class="intro">Questions, problems or ideas about Waqt? Write to us. We usually reply within a few days.</p>
+    <a class="mail" href="mailto:waqt@staalstudio.com?subject=Waqt">waqt@staalstudio.com</a>
+    <p class="intro">If you are reporting a problem, please include your phone model, the app version (at the bottom of Settings) and your city.</p>
+
+    <section><h2>Notifications arrive late or not at all</h2><p>In your phone's settings, turn off battery saving for Waqt and, on Android, allow "Alarms &amp; reminders". Silent mode and Focus can also hold notifications back.</p></section>
+
+    <section><h2>Times differ from my mosque's timetable</h2><p>Times are calculated on your device with the method you choose. Pick the method for your country under «Calculation Method» in Settings; a difference of a few minutes is normal.</p></section>
+
+    <section><h2>My purchases are missing</h2><p>Make sure you are signed in with the same Google Play or Apple account, then tap «Restore Purchases» in Settings.</p></section>
+
+    <section><h2>Where is my data?</h2><p>Waqt needs no account; your location and settings stay on your device and are removed when you delete the app. More: <a href="./">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p></section>
+  </div>
+
+  <!-- العربية -->
+  <div class="lang-block" data-lang="ar" dir="rtl">
+    <p class="intro">لأي سؤال أو مشكلة أو اقتراح حول Waqt، راسلنا. نردّ عادةً خلال أيام قليلة.</p>
+    <a class="mail" href="mailto:waqt@staalstudio.com?subject=Waqt" dir="ltr">waqt@staalstudio.com</a>
+    <p class="intro">عند الإبلاغ عن مشكلة، يُرجى ذكر طراز الهاتف وإصدار التطبيق (أسفل «الإعدادات») ومدينتك.</p>
+
+    <section><h2>الإشعارات تتأخر أو لا تصل</h2><p>من إعدادات الهاتف، أوقف توفير البطارية لتطبيق Waqt، وفي أندرويد اسمح بإذن «المنبّهات والتذكيرات». قد يؤخّر الوضع الصامت أو وضع التركيز الإشعارات أيضًا.</p></section>
+
+    <section><h2>المواقيت تختلف عن تقويم مسجدي</h2><p>تُحسب المواقيت على جهازك حسب الطريقة التي تختارها. اختر طريقة بلدك من «طريقة الحساب» في «الإعدادات»؛ الفرق بضع دقائق أمر طبيعي.</p></section>
+
+    <section><h2>مشترياتي لا تظهر</h2><p>تأكّد من تسجيل الدخول بحساب Google Play أو Apple نفسه، ثم اضغط «استعادة المشتريات» في «الإعدادات».</p></section>
+
+    <section><h2>أين بياناتي؟</h2><p>لا يتطلب Waqt أي حساب؛ يبقى موقعك وإعداداتك على جهازك فقط، وتُحذف عند حذف التطبيق. للمزيد: <a href="./">سياسة الخصوصية</a></p></section>
+  </div>
+
+  <footer>© 2026 Staal Studio · Waqt</footer>
+</div>
+
+<script>
+  const titles = { tr: "Destek", en: "Support", ar: "الدعم" };
+  function setLang(lang) {
+    document.querySelectorAll('.lang-block').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    document.querySelectorAll('.langs button').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    document.getElementById('pageTitle').textContent = titles[lang];
+    document.documentElement.lang = lang;
+  }
+  const preferred = (navigator.language || 'tr').slice(0, 2);
+  if (preferred === 'ar') setLang('ar');
+  else if (preferred !== 'tr') setLang('en');
+</script>
+</body>
+</html>
